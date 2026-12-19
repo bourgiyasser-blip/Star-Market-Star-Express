@@ -3,13 +3,14 @@
 <title>Star Express</title>
 <meta name="claude:search" content="Boutique en ligne d'une épicerie : accueil par familles de produits (boissons, snacking, glaces), recherche, panier et commande avec paiement Wave, Orange Money, Djamo ou espèces. Un espace gestion permet d'ajouter des produits avec photo et prix, de suivre les stocks et les commandes. Couleurs bissap et mangue, étal dessiné sous un auvent rayé. Site e-commerce, supermarché en ligne, livraison de courses.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<style>@font-face{font-family:Afrah;src:url(fonts/Afrah.woff2) format("woff2"),url(fonts/Afrah.woff) format("woff"),url(fonts/Afrah.otf) format("opentype"),url(fonts/Afrah.ttf) format("truetype");font-display:swap}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Lilita+One&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1c0a13);--card:light-dark(#fff,#2a121e);--ink:light-dark(#2b0a18,#fdeef3);--mut:light-dark(#75505f,#c9a3b2);--line:light-dark(#eddde3,#4a2636);--soft:light-dark(#fff3d1,#3a1a29);--bis:#8a0f3f;--act:light-dark(#8a0f3f,#ffc224);--actink:light-dark(#fff,#2b0a18);--man:#ffc224;--red:light-dark(#b3261e,#ff9d94);--ok:light-dark(#136b3a,#7fdca4)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Lilita One",Figtree,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:Afrah,"Lilita One",Figtree,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
 h2{font-size:clamp(28px,4vw,38px)}h3{font-size:21px}p{margin:0}
 .w{max-width:1240px;margin-inline:auto;padding-inline:max(16px,3vw)}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
@@ -25,7 +26,7 @@ label>span{display:block;font-weight:700;font-size:15px;margin-bottom:5px}small{
 <style>
 header{background:var(--bis);color:#fff;position:sticky;top:0;z-index:5}
 header .w{display:flex;align-items:center;gap:6px 20px;min-height:66px;flex-wrap:wrap;padding-block:8px}
-.logo{display:flex;align-items:center;gap:8px;font:25px/1 "Lilita One",sans-serif;color:#fff;text-decoration:none}.logo svg{width:34px}
+.logo{display:flex;align-items:center;gap:8px;font:25px/1 Afrah,"Lilita One",sans-serif;color:#fff;text-decoration:none}.logo svg{width:34px}
 nav{display:flex;gap:4px;margin-right:auto}nav a{color:#fff;text-decoration:none;font-weight:700;padding:10px 12px;border-radius:10px}nav a[aria-current]{background:#6b0a30}
 #cartb{background:var(--man);color:#2b0a18}
 @media(max-width:600px){.logo{margin-right:auto}nav{order:3;width:100%}nav a{flex:1;text-align:center}}
@@ -50,12 +51,12 @@ nav{display:flex;gap:4px;margin-right:auto}nav a{color:#fff;text-decoration:none
 @media(max-width:560px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}}
 .p{display:flex;flex-direction:column}.pic{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;display:grid;place-items:center;margin-bottom:10px}
 .pic svg{width:78%}.pic img{width:100%;height:100%;object-fit:cover}.pic b{position:absolute;left:10px;top:10px;background:#fff;color:#2b0a18;border-radius:8px;padding:3px 9px;font-size:14px}.pic b.n{background:var(--man)}
-.p.out .pic>:first-child{opacity:.4}.p strong{line-height:1.25}.p .pr{font:22px/1.2 "Lilita One",sans-serif;margin:6px 0 10px}
+.p.out .pic>:first-child{opacity:.4}.p strong{line-height:1.25}.p .pr{font:22px/1.2 Afrah,"Lilita One",sans-serif;margin:6px 0 10px}
 .q{margin-top:auto}.q>.b{width:100%}.st{display:grid;grid-template-columns:46px 1fr 46px;align-items:center;text-align:center;background:var(--soft);border-radius:12px;font-weight:800}.st button{height:46px;border:0;border-radius:12px;background:var(--act);color:var(--actink);font-size:22px;line-height:1}
 .none{grid-column:1/-1;padding:40px 16px;text-align:center;background:var(--soft);border-radius:18px}
 #fams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 #fams a{position:relative;display:flex;flex-direction:column;gap:2px;border-radius:22px;padding:20px 22px 0;color:#2b0a18;text-decoration:none;overflow:hidden;min-height:224px}
-#fams strong{font:400 clamp(20px,2.4vw,29px)/1.1 "Lilita One",sans-serif}#fams a>span{font-size:15px;font-weight:600}
+#fams strong{font:400 clamp(20px,2.4vw,29px)/1.1 Afrah,"Lilita One",sans-serif}#fams a>span{font-size:15px;font-weight:600}
 #fams .im{margin-top:auto;display:flex;align-items:end;justify-content:center;padding:12px 0 14px}#fams .im>*{width:36%;aspect-ratio:1;flex:none;transition:transform .18s}#fams .im>:nth-child(2){width:44%;margin-inline:-6%;position:relative;z-index:1}#fams .im img{object-fit:cover;border-radius:14px}
 #fams a:hover .im>:nth-child(2){transform:translateY(-6px)}
 @media(max-width:760px){#fams{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#fams a{padding:14px 14px 0;min-height:172px;border-radius:18px}}
@@ -86,7 +87,7 @@ dl{margin:20px 0;display:grid;gap:14px}dt{font-weight:700}dd{margin:0;color:var(
 
 <style>
 #tabs{display:flex;gap:4px;border-bottom:1.5px solid var(--line);margin-block:20px 24px}#tabs a{flex:none;padding:12px 14px;font-weight:700;text-decoration:none;color:var(--mut);border-bottom:4px solid transparent}#tabs a[aria-current]{color:var(--ink);border-color:var(--act)}
-.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:28px}.kpi div{background:var(--soft);border-radius:16px;padding:14px 16px}.kpi b{display:block;font:clamp(22px,4.5vw,36px)/1.1 "Lilita One",sans-serif}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:28px}.kpi div{background:var(--soft);border-radius:16px;padding:14px 16px}.kpi b{display:block;font:clamp(22px,4.5vw,36px)/1.1 Afrah,"Lilita One",sans-serif}
 .li{display:grid;gap:12px;padding-block:16px;border-bottom:1px solid var(--line)}.li .x{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.li .x>:first-child{margin-right:auto}
 .tag{font-size:14px;font-weight:800;padding:3px 10px;border-radius:8px;background:var(--soft);white-space:nowrap}.tag.r{background:none;color:var(--red);box-shadow:inset 0 0 0 1.5px}.tag.g{background:none;color:var(--ok);box-shadow:inset 0 0 0 1.5px}
 .s{display:grid;grid-template-columns:56px minmax(0,1fr) auto auto;gap:8px 14px;align-items:center;padding-block:12px;border-bottom:1px solid var(--line)}.s .pic{margin:0;border-radius:12px;width:56px}
@@ -128,14 +129,14 @@ details{border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--line);padding:4px 
 </main>
 
 <style>
-footer{background:var(--man);color:#2b0a18}footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;padding-block:28px}footer a{color:inherit;font-weight:700;padding-block:10px;margin-right:20px}footer b{font:24px "Lilita One",sans-serif}
+footer{background:var(--man);color:#2b0a18}footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;padding-block:28px}footer a{color:inherit;font-weight:700;padding-block:10px;margin-right:20px}footer b{font:24px Afrah,"Lilita One",sans-serif}
 dialog{border:0;padding:0;margin:0 0 0 auto;width:min(460px,100%);max-width:100%;height:100dvh;max-height:none;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#2b0a1899}
 #dlg[open]{display:flex;flex-direction:column}.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:var(--bis);color:#fff}.dh button{background:none;color:#fff;border:0;font-weight:700;min-height:44px}
 .db{padding:20px;overflow:auto;flex:1;display:grid;gap:18px;align-content:start}.ln{display:grid;grid-template-columns:60px minmax(0,1fr) 138px;gap:12px;align-items:center}.ln .pic{width:60px;margin:0;border-radius:12px}
-.tot{display:grid;gap:4px;border-top:1.5px solid var(--line);padding-top:14px}.tot div{display:flex;justify-content:space-between}.tot .T{font:26px/1.3 "Lilita One",sans-serif}
+.tot{display:grid;gap:4px;border-top:1.5px solid var(--line);padding-top:14px}.tot div{display:flex;justify-content:space-between}.tot .T{font:26px/1.3 Afrah,"Lilita One",sans-serif}
 fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}legend{font-weight:700;margin-bottom:6px;padding:0}
 .o{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 12px;border-radius:12px;box-shadow:inset 0 0 0 1.5px var(--line);font-weight:700;cursor:pointer}.o:has(:checked){box-shadow:inset 0 0 0 3px var(--act);background:var(--soft)}.o input{accent-color:var(--act);width:18px;height:18px;margin:0;flex:none}.o i{width:14px;height:14px;border-radius:50%;margin-left:auto;flex:none}
-.pay{background:var(--soft);border-radius:16px;padding:18px;display:grid;gap:6px}.pay b{font:30px/1.1 "Lilita One",sans-serif}
+.pay{background:var(--soft);border-radius:16px;padding:18px;display:grid;gap:6px}.pay b{font:30px/1.1 Afrah,"Lilita One",sans-serif}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2b0a18;color:#fff;padding:12px 20px;border-radius:12px;font-weight:700;z-index:20;width:max-content;max-width:calc(100vw - 32px);box-shadow:0 0 0 2px var(--man)}
 </style>
 <footer><div class="w"><b>Star Express</b><div><a href="#boutique">Boutique</a><a href="#contact">Contact</a><a href="#commandes" id="fg" hidden>Espace gérant</a></div><small id="src" hidden style="color:inherit;width:100%">Certaines photos viennent d’<a href="https://world.openfoodfacts.org" target="_blank" rel="noopener" style="margin:0">Open Food Facts</a>, licence CC BY-SA 3.0.</small></div></footer>
