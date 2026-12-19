@@ -43,3 +43,20 @@ Comptez environ 15 minutes. Le service Supabase est gratuit pour démarrer.
 - Annuler une commande remet les quantités en stock.
 - Sans les deux clés, le site reste en mode essai, comme avant.
 - Le site doit être publié sur une vraie adresse (hébergement) pour que vos clients y accèdent. Ce sera la prochaine étape.
+
+## 6. Activer l'espace client (une seule fois, 2 minutes)
+L'espace client permet à vos clients de créer un compte avec **leur numéro de téléphone et un code à 4 chiffres** (ni e-mail, ni mot de passe). Leurs coordonnées et leurs adresses se remplissent toutes seules à chaque commande, ils suivent leurs commandes en direct et peuvent recommander en un geste.
+
+1. Dans Supabase, ouvrez **SQL Editor**, puis **New query**.
+2. Ouvrez le fichier `supabase-espace-client.sql`, copiez tout son contenu et collez-le.
+3. Cliquez sur **Run**. Le message « Success » doit s'afficher.
+4. Sur le site, ouvrez **Mon compte**, créez un compte de test et passez une commande : elle apparaît dans Gestion avec l'étiquette « Compte client ».
+
+Tant que ce fichier n'est pas lancé, le site marche comme avant : la page Mon compte affiche « L'espace client arrive très bientôt » et les commandes sans compte fonctionnent normalement.
+
+### Bon à savoir
+- Vous n'avez rien à changer dans **Authentication** : les comptes clients sont séparés de votre compte gérant.
+- Après 5 codes faux, le compte est bloqué 15 minutes, puis de plus en plus longtemps. Personne ne peut deviner un code en essayant au hasard.
+- **Code oublié** : dans **Gestion, Clients**, cliquez sur « Donner un nouveau code », puis « Envoyer par WhatsApp ». Le client est déconnecté de ses anciens téléphones.
+- Le client peut annuler lui-même une commande tant qu'elle n'est ni prête ni payée. Le stock revient tout seul.
+- La position GPS enregistrée par le client apparaît dans Gestion (« Voir la position GPS ») et dans le message WhatsApp de la commande.
