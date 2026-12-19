@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>Star Express</title>
-<meta name="claude:search" content="Boutique en ligne d'une épicerie : accueil par familles de produits (boissons, snacking, glaces), recherche, panier et commande avec paiement Wave, Orange Money, Djamo ou espèces. Un espace gestion permet d'ajouter des produits avec photo et prix, de suivre les stocks et les commandes. Couleurs bissap et mangue, étal dessiné sous un auvent rayé. Site e-commerce, supermarché en ligne, livraison de courses.">
+<meta name="claude:search" content="Boutique en ligne d'une épicerie : accueil par familles de produits (boissons, snacking, glaces), recherche, panier et commande avec paiement Wave, Orange Money, Djamo ou espèces. Un espace gestion permet d'ajouter des produits avec photo et prix, de suivre les stocks et les commandes. Couleurs du logo Star Market : rouge, jaune et vert, étal dessiné sous un auvent rayé. Site e-commerce, supermarché en ligne, livraison de courses.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22168%208%20108%20108%22%3E%3Cpath%20d%3D%22M197.6%2016.1L225.5%2037.2L258.1%2024.6L246.6%2057.7L268.7%2084.8L233.7%2084.1L214.8%20113.5L204.6%2080.0L170.8%2071.0L199.5%2051.0Z%22%20fill%3D%22%23ffe14d%22/%3E%3Cpath%20d%3D%22M222.0%2062.0L197.6%2016.1L225.5%2037.2ZM222.0%2062.0L258.1%2024.6L246.6%2057.7ZM222.0%2062.0L268.7%2084.8L233.7%2084.1ZM222.0%2062.0L214.8%20113.5L204.6%2080.0ZM222.0%2062.0L170.8%2071.0L199.5%2051.0Z%22%20fill%3D%22%23f1cd34%22/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,650&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0a13);--card:light-dark(#fff,#2a121e);--ink:light-dark(#2b0a18,#fdeef3);--mut:light-dark(#75505f,#c9a3b2);--line:light-dark(#eddde3,#4a2636);--soft:light-dark(#fff3d1,#3a1a29);--bis:#8a0f3f;--act:light-dark(#8a0f3f,#ffc224);--actink:light-dark(#fff,#2b0a18);--man:#ffc224;--red:light-dark(#b3261e,#ff9d94);--ok:light-dark(#136b3a,#7fdca4)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a120e);--card:light-dark(#fff,#271b15);--ink:light-dark(#26130d,#fbf1ea);--mut:light-dark(#6e5a52,#c9b2a6);--line:light-dark(#eee3dc,#4a372d);--soft:light-dark(#fff6cc,#382720);--sign:#1f1511;--bis:#d4301e;--act:light-dark(#d4301e,#ffe14d);--actink:light-dark(#fff,#26130d);--man:#ffe14d;--grn:light-dark(#2a7d18,#5fd636);--grnink:light-dark(#fff,#1f1511);--red:light-dark(#b3261e,#ff9d94);--ok:light-dark(#2a7d18,#7fe35a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
@@ -23,16 +24,16 @@ label>span{display:block;font-weight:700;font-size:15px;margin-bottom:5px}small{
 </style></head><body>
 
 <style>
-header{background:var(--bis);color:#fff;position:sticky;top:0;z-index:5}
+header{background:var(--sign);color:#fff;position:sticky;top:0;z-index:5}
 header .w{display:flex;align-items:center;gap:6px 20px;min-height:66px;flex-wrap:wrap;padding-block:8px}
-.logo{display:flex;align-items:center;gap:8px;font:25px/1 Fraunces,Georgia,serif,sans-serif;color:#fff;text-decoration:none}.logo svg{width:34px}
-nav{display:flex;gap:4px;margin-right:auto}nav a{color:#fff;text-decoration:none;font-weight:700;padding:10px 12px;border-radius:10px}nav a[aria-current]{background:#6b0a30}
-#cartb{background:var(--man);color:#2b0a18}#meb{background:#6b0a30;color:#fff;padding-inline:14px}#meb svg{width:20px;height:20px;flex:none}#meb[aria-current]{box-shadow:inset 0 0 0 2px var(--man)}#men{max-width:10ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sm{display:none}
+.logo{display:flex;align-items:center;text-decoration:none;padding-block:2px}.logo svg{height:60px;width:auto;display:block}
+nav{display:flex;gap:4px;margin-right:auto}nav a{color:#fff;text-decoration:none;font-weight:700;padding:10px 12px;border-radius:10px}nav a[aria-current]{background:#3a2a22;box-shadow:inset 0 -3px 0 var(--man)}
+#cartb{background:var(--man);color:#26130d}#meb{background:#3a2a22;color:#fff;padding-inline:14px}#meb svg{width:20px;height:20px;flex:none}#meb[aria-current]{box-shadow:inset 0 0 0 2px var(--man)}#men{max-width:10ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sm{display:none}
 @media(max-width:600px){.logo{margin-right:auto}nav{order:3;width:100%}nav a{flex:1;text-align:center}header .w{column-gap:8px}#meb,#cartb{padding-inline:12px}.lg{display:none}.sm{display:inline}#cartb .lg{display:inline;position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
-@media(max-width:420px){.logo{font-size:22px}.logo svg{width:28px}}
+@media(max-width:420px){.logo svg{height:44px}}
 </style>
 <header><div class="w">
-<a class="logo" href="#boutique"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l5.4 11.6 12.6 1.6-9.3 8.7 2.4 12.6L20 30.300 8.900 36.500l2.400-12.600L2 15.200l12.600-1.600z" fill="#ffc224"/><path d="M20 2l5.400 11.600 12.600 1.600-9.300 8.700 2.400 12.600L20 30.300z" fill="#f09a12"/></svg>Star Express</a>
+<a class="logo" href="#boutique" aria-label="Star Market, accueil de la boutique"><svg viewBox="0 6 276 112" aria-hidden="true"><path d="M197.6 16.1L225.5 37.2L258.1 24.6L246.6 57.7L268.7 84.8L233.7 84.1L214.8 113.5L204.6 80.0L170.8 71.0L199.5 51.0Z" fill="#ffe14d"/><path d="M222.0 62.0L197.6 16.1L225.5 37.2ZM222.0 62.0L258.1 24.6L246.6 57.7ZM222.0 62.0L268.7 84.8L233.7 84.1ZM222.0 62.0L214.8 113.5L204.6 80.0ZM222.0 62.0L170.8 71.0L199.5 51.0Z" fill="#f1cd34"/><path d="M28.7 74.8Q19.7 74.8 13.8 72.4Q8 69.9 5.5 65.9Q3 61.9 3.8 57.4Q4 56.6 4.6 56.1Q5.2 55.5 6 55.5H21.5Q22.9 55.5 23.5 55.9Q24.1 56.3 24.8 56.9Q25.5 57.5 26.3 58Q27 58.4 28.1 58.6Q29.2 58.8 30.5 58.8Q33.3 58.8 35.1 58.2Q36.9 57.6 37.1 56.5Q37.4 55.5 36.6 54.9Q35.7 54.2 33.5 53.7Q31.3 53.2 27.4 52.7Q21.1 51.8 16.8 49.4Q12.5 46.9 10.8 42.9Q9 38.9 10.2 33.5Q12 25.1 19.1 20.5Q26.2 15.8 37.4 15.8Q43 15.8 47.5 17.4Q52.1 19 55.3 21.6Q58.5 24.1 60.1 27.1Q61.6 30 61.2 32.8Q61.1 33.5 60.4 34Q59.8 34.6 59.1 34.6H42.7Q41.6 34.6 40.9 34.2Q40.3 33.9 39.7 33.2Q39.3 32.8 38.4 32.3Q37.4 31.8 35.7 31.8Q33.6 31.8 32.5 32.4Q31.5 33 31.2 34.1Q31.1 34.8 31.7 35.5Q32.3 36.1 34.1 36.6Q36 37.1 39.6 37.6Q47.6 38.6 52.1 41Q56.6 43.5 58 47.4Q59.5 51.3 58.4 56.6Q56.5 65.6 49 70.2Q41.6 74.8 28.7 74.8ZM83.8 74Q77.9 74 73.4 72.4Q68.9 70.8 66.8 66.9Q64.8 63.1 66.2 56.4L68.5 45.7H62Q61.1 45.7 60.6 45.1Q60.1 44.4 60.3 43.5L62.3 33.6Q62.5 32.7 63.3 32Q64.1 31.4 65 31.4H71.5L74.4 18Q74.6 17.1 75.3 16.4Q76.1 15.8 77 15.8H91.4Q92.3 15.8 92.8 16.4Q93.3 17.1 93.2 18L90.3 31.4H100.6Q101.5 31.4 102 32Q102.5 32.7 102.4 33.6L100.3 43.5Q100.1 44.4 99.3 45.1Q98.5 45.7 97.6 45.7H87.3L85.3 54.7Q85.1 56 85.2 56.9Q85.4 57.8 86.1 58.3Q86.8 58.8 88 58.8H95.5Q96.4 58.8 96.9 59.5Q97.4 60.1 97.2 61L94.9 71.8Q94.7 72.7 93.9 73.3Q93.2 74 92.3 74ZM114 74.8Q110.5 74.8 107.5 73.8Q104.5 72.8 102.5 70.5Q100.5 68.3 99.8 64.7Q99 61 99.8 55.9Q100.3 54 100.5 52.6Q100.8 51.2 101.2 49.4Q102.5 44.6 104.5 41Q106.6 37.4 109.3 35.1Q112.1 32.8 115.4 31.7Q118.8 30.5 122.6 30.5Q127.3 30.5 129.9 31.7Q132.4 32.8 134 34.6L134.2 33.6Q134.4 32.7 135.1 32Q135.9 31.4 136.8 31.4H150.7Q151.6 31.4 152.1 32Q152.7 32.7 152.5 33.6L144.4 71.8Q144.2 72.7 143.4 73.3Q142.6 74 141.7 74H127.8Q126.9 74 126.4 73.3Q125.8 72.7 126 71.8L126.4 69.9Q124 72.1 121.1 73.5Q118.3 74.8 114 74.8ZM123.1 60.1Q124.7 60.1 125.7 59.6Q126.7 59 127.3 57.9Q127.9 56.9 128.3 55.4Q128.8 53.5 129 52.3Q129.3 51.1 129.5 49.3Q129.8 48 129.5 47.1Q129.3 46.2 128.5 45.7Q127.7 45.2 126.3 45.2Q124.9 45.2 123.9 45.8Q122.9 46.4 122.3 47.4Q121.7 48.5 121.2 50Q120.9 51.2 120.6 52.7Q120.3 54.2 120.1 55.4Q119.9 56.9 120.1 57.9Q120.2 59 120.9 59.6Q121.7 60.1 123.1 60.1ZM150.6 74Q149.7 74 149.1 73.3Q148.6 72.7 148.8 71.8L156.9 33.6Q157 32.7 157.9 32Q158.7 31.4 159.6 31.4H173.9Q174.8 31.4 175.3 32Q175.8 32.7 175.6 33.6L175.1 36.4Q177.1 34.2 179.9 32.8Q182.7 31.4 187.3 31.4H192.9Q193.8 31.4 194.3 32Q194.8 32.7 194.6 33.6L191.9 46.4Q191.7 47.3 190.9 47.9Q190.1 48.6 189.2 48.6H178.6Q176.1 48.6 174.7 49.8Q173.3 51 172.7 53.5L168.8 71.8Q168.6 72.7 167.8 73.3Q167 74 166.1 74Z" fill="#a3190f" transform="translate(1.5 2.5)"/><path d="M28.7 74.8Q19.7 74.8 13.8 72.4Q8 69.9 5.5 65.9Q3 61.9 3.8 57.4Q4 56.6 4.6 56.1Q5.2 55.5 6 55.5H21.5Q22.9 55.5 23.5 55.9Q24.1 56.3 24.8 56.9Q25.5 57.5 26.3 58Q27 58.4 28.1 58.6Q29.2 58.8 30.5 58.8Q33.3 58.8 35.1 58.2Q36.9 57.6 37.1 56.5Q37.4 55.5 36.6 54.9Q35.7 54.2 33.5 53.7Q31.3 53.2 27.4 52.7Q21.1 51.8 16.8 49.4Q12.5 46.9 10.8 42.9Q9 38.9 10.2 33.5Q12 25.1 19.1 20.5Q26.2 15.8 37.4 15.8Q43 15.8 47.5 17.4Q52.1 19 55.3 21.6Q58.5 24.1 60.1 27.1Q61.6 30 61.2 32.8Q61.1 33.5 60.4 34Q59.8 34.6 59.1 34.6H42.7Q41.6 34.6 40.9 34.2Q40.3 33.9 39.7 33.2Q39.3 32.8 38.4 32.3Q37.4 31.8 35.7 31.8Q33.6 31.8 32.5 32.4Q31.5 33 31.2 34.1Q31.1 34.8 31.7 35.5Q32.3 36.1 34.1 36.6Q36 37.1 39.6 37.6Q47.6 38.6 52.1 41Q56.6 43.5 58 47.4Q59.5 51.3 58.4 56.6Q56.5 65.6 49 70.2Q41.6 74.8 28.7 74.8ZM83.8 74Q77.9 74 73.4 72.4Q68.9 70.8 66.8 66.9Q64.8 63.1 66.2 56.4L68.5 45.7H62Q61.1 45.7 60.6 45.1Q60.1 44.4 60.3 43.5L62.3 33.6Q62.5 32.7 63.3 32Q64.1 31.4 65 31.4H71.5L74.4 18Q74.6 17.1 75.3 16.4Q76.1 15.8 77 15.8H91.4Q92.3 15.8 92.8 16.4Q93.3 17.1 93.2 18L90.3 31.4H100.6Q101.5 31.4 102 32Q102.5 32.7 102.4 33.6L100.3 43.5Q100.1 44.4 99.3 45.1Q98.5 45.7 97.6 45.7H87.3L85.3 54.7Q85.1 56 85.2 56.9Q85.4 57.8 86.1 58.3Q86.8 58.8 88 58.8H95.5Q96.4 58.8 96.9 59.5Q97.4 60.1 97.2 61L94.9 71.8Q94.7 72.7 93.9 73.3Q93.2 74 92.3 74ZM114 74.8Q110.5 74.8 107.5 73.8Q104.5 72.8 102.5 70.5Q100.5 68.3 99.8 64.7Q99 61 99.8 55.9Q100.3 54 100.5 52.6Q100.8 51.2 101.2 49.4Q102.5 44.6 104.5 41Q106.6 37.4 109.3 35.1Q112.1 32.8 115.4 31.7Q118.8 30.5 122.6 30.5Q127.3 30.5 129.9 31.7Q132.4 32.8 134 34.6L134.2 33.6Q134.4 32.7 135.1 32Q135.9 31.4 136.8 31.4H150.7Q151.6 31.4 152.1 32Q152.7 32.7 152.5 33.6L144.4 71.8Q144.2 72.7 143.4 73.3Q142.6 74 141.7 74H127.8Q126.9 74 126.4 73.3Q125.8 72.7 126 71.8L126.4 69.9Q124 72.1 121.1 73.5Q118.3 74.8 114 74.8ZM123.1 60.1Q124.7 60.1 125.7 59.6Q126.7 59 127.3 57.9Q127.9 56.9 128.3 55.4Q128.8 53.5 129 52.3Q129.3 51.1 129.5 49.3Q129.8 48 129.5 47.1Q129.3 46.2 128.5 45.7Q127.7 45.2 126.3 45.2Q124.9 45.2 123.9 45.8Q122.9 46.4 122.3 47.4Q121.7 48.5 121.2 50Q120.9 51.2 120.6 52.7Q120.3 54.2 120.1 55.4Q119.9 56.9 120.1 57.9Q120.2 59 120.9 59.6Q121.7 60.1 123.1 60.1ZM150.6 74Q149.7 74 149.1 73.3Q148.6 72.7 148.8 71.8L156.9 33.6Q157 32.7 157.9 32Q158.7 31.4 159.6 31.4H173.9Q174.8 31.4 175.3 32Q175.8 32.7 175.6 33.6L175.1 36.4Q177.1 34.2 179.9 32.8Q182.7 31.4 187.3 31.4H192.9Q193.8 31.4 194.3 32Q194.8 32.7 194.6 33.6L191.9 46.4Q191.7 47.3 190.9 47.9Q190.1 48.6 189.2 48.6H178.6Q176.1 48.6 174.7 49.8Q173.3 51 172.7 53.5L168.8 71.8Q168.6 72.7 167.8 73.3Q167 74 166.1 74Z" fill="#e33a27"/><path d="M96.2 97.3Q94.9 97.3 94.3 96.5Q93.7 95.7 93.9 94.2L95.5 84.1Q95.7 82.8 96.5 82.1Q97.3 81.5 98.6 81.5Q99.9 81.5 100.5 82.3Q101 83 100.8 84.5L100.6 85.8L100.5 84.5Q101.4 82.9 102.8 82.1Q104.2 81.4 105.6 81.4Q107.3 81.4 108.4 82.3Q109.6 83.1 110 84.8L109.6 84.5Q110.5 83 111.9 82.2Q113.3 81.4 115 81.4Q116.7 81.4 117.8 82.1Q119 82.8 119.5 84.2Q119.9 85.7 119.6 88L118.5 94.6Q118.3 95.9 117.6 96.6Q116.8 97.3 115.4 97.3Q114.1 97.3 113.5 96.5Q112.9 95.7 113.1 94.2L114 88Q114.2 86.9 113.9 86.2Q113.5 85.6 112.6 85.6Q111.5 85.6 110.8 86.5Q110.1 87.3 109.8 88.9L108.9 94.6Q108.7 95.9 108 96.6Q107.2 97.3 105.8 97.3Q104.5 97.3 103.9 96.5Q103.3 95.7 103.5 94.2L104.5 88Q104.7 86.9 104.3 86.2Q103.9 85.6 103 85.6Q102 85.6 101.2 86.5Q100.5 87.3 100.3 88.9L99.4 94.6Q99 97.3 96.2 97.3ZM126.4 97.3Q124.9 97.3 123.7 96.7Q122.6 96 121.9 94.9Q121.2 93.8 121.2 92.5Q121.2 90.9 122.1 89.9Q123 88.8 124.9 88.4Q126.8 87.9 129.7 87.9H132.1L131.7 90.5H129.7Q128.5 90.5 127.8 90.6Q127.1 90.8 126.8 91.2Q126.4 91.5 126.4 92.1Q126.4 92.9 127 93.3Q127.5 93.7 128.3 93.7Q129.2 93.7 129.8 93.4Q130.4 93.1 130.8 92.5Q131.1 91.9 131.3 91.2L131.8 87.6Q132 86.6 131.4 86Q130.8 85.4 129.3 85.4Q128.4 85.4 127.6 85.6Q126.7 85.7 125.7 86.1Q124.9 86.4 124.3 86.2Q123.7 86 123.3 85.5Q123 85 123 84.3Q123.1 83.7 123.5 83.1Q124 82.6 125 82.2Q126.4 81.7 127.6 81.6Q128.9 81.4 130.1 81.4Q132.9 81.4 134.5 82.4Q136.1 83.5 136.6 85.2Q137.2 86.9 136.8 88.9L135.9 94.6Q135.7 95.9 135 96.6Q134.2 97.3 133 97.3Q131.8 97.3 131.2 96.6Q130.6 95.8 130.9 94.3L131.1 93L131.1 94Q130.7 95.2 129.9 95.9Q129.2 96.7 128.3 97Q127.4 97.3 126.4 97.3ZM141.1 97.3Q139.8 97.3 139.2 96.5Q138.6 95.7 138.8 94.2L140.4 84.1Q140.6 82.8 141.4 82.1Q142.2 81.5 143.5 81.5Q144.8 81.5 145.4 82.3Q146 83 145.7 84.5L145.6 85.5H145.3Q145.8 83.7 147.2 82.6Q148.6 81.5 150.4 81.4Q151.4 81.4 151.8 81.8Q152.3 82.2 152.3 83.2Q152.3 84.7 151.6 85.4Q150.9 86.1 149.6 86.2L148.4 86.3Q146.8 86.5 146.1 87.2Q145.4 88 145.1 89.7L144.4 94.6Q144.1 96 143.3 96.6Q142.5 97.3 141.1 97.3ZM154.3 97.3Q153 97.3 152.4 96.4Q151.8 95.6 152 94.1L154.6 77.6Q154.8 76.2 155.6 75.5Q156.4 74.9 157.8 74.9Q159.1 74.9 159.7 75.7Q160.3 76.6 160.1 78.1L158.5 87.9H158.6L163.2 83.1Q164 82.2 164.6 81.9Q165.3 81.5 166.3 81.5Q167.5 81.5 168 82.1Q168.5 82.6 168.5 83.5Q168.4 84.4 167.6 85.3L163.1 90L162.9 88L166.6 93.5Q167.2 94.4 167.2 95.3Q167.1 96.2 166.5 96.7Q165.8 97.3 164.8 97.3Q163.5 97.3 162.8 96.8Q162.2 96.3 161.4 95.2L158.2 90.4H158.1L157.4 94.6Q157 97.3 154.3 97.3ZM177.8 97.3Q175.4 97.3 173.5 96.5Q171.7 95.6 170.7 94Q169.7 92.3 169.7 90.2Q169.7 87.6 170.8 85.6Q172 83.6 174 82.5Q176 81.4 178.4 81.4Q180.4 81.4 181.8 82.1Q183.2 82.7 184 83.8Q184.8 84.9 185.1 86.4Q185.4 87.8 185.2 89.2Q185.1 90 184.8 90.3Q184.4 90.5 183.9 90.5H174.2L174.5 87.9H181.4L180.9 88.3Q181.1 87.3 180.8 86.6Q180.6 85.8 180 85.4Q179.4 85 178.4 85Q177.4 85 176.7 85.4Q176 85.9 175.6 86.6Q175.2 87.4 175.1 88.3L174.8 89.5Q174.6 91.3 175.5 92.3Q176.5 93.3 178.4 93.3Q179.2 93.3 180 93.1Q180.9 93 181.6 92.7Q182.4 92.3 183 92.5Q183.6 92.7 183.8 93.2Q184.1 93.7 184.1 94.3Q184 95 183.7 95.5Q183.3 96.1 182.5 96.4Q181.5 96.9 180.2 97.1Q179 97.3 177.8 97.3ZM194.5 97.3Q192.1 97.3 190.6 96.5Q189.1 95.7 188.5 94.2Q188 92.7 188.3 90.8L189.1 85.8H188.4Q187.4 85.8 186.8 85.4Q186.2 84.9 186.2 84.1Q186.2 83 186.9 82.4Q187.7 81.7 188.9 81.7H189.7L190 79.6Q190.3 78.3 191 77.7Q191.8 77 193 77Q194.5 77 195.1 77.8Q195.7 78.6 195.5 80L195.2 81.7H197.5Q198.5 81.7 199.1 82.2Q199.7 82.6 199.7 83.5Q199.7 84.4 199 85.1Q198.3 85.8 197.2 85.8H194.6L193.8 90.6Q193.6 91.8 194.1 92.4Q194.6 92.9 195.6 92.9Q196 92.9 196.3 92.8Q196.7 92.8 197 92.8Q197.6 92.8 197.9 93.1Q198.1 93.4 198.1 94.3Q198.1 95.8 197.6 96.4Q197.1 97 196.3 97.2Q195.8 97.2 195.4 97.3Q194.9 97.3 194.5 97.3Z" fill="#5fd636" stroke="#5fd636" stroke-width="1.1" stroke-linejoin="round"/></svg></a>
 <nav aria-label="Principal"><a href="#boutique">Boutique</a><a href="#contact">Contact</a><a href="#commandes" id="navg">Gestion</a></nav>
 <a class="b" id="meb" href="#compte"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2" fill="currentColor"/><path d="M3.5 21c.8-4.6 4.2-7 8.5-7s7.7 2.4 8.5 7z" fill="currentColor"/></svg><span id="men"><span class="lg">Mon c</span><span class="sm">C</span>ompte</span></a><button class="b" id="cartb" data-a="cart"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:20px;height:20px;flex:none"><path d="M2 4h3l2.4 11h11L21 7H7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="20" r="1.8" fill="currentColor"/><circle cx="17" cy="20" r="1.8" fill="currentColor"/></svg><span class="lg">Panier</span><span id="cartn">0</span></button>
 </div></header>
@@ -41,7 +42,7 @@ nav{display:flex;gap:4px;margin-right:auto}nav a{color:#fff;text-decoration:none
 .hero{background:var(--bis);color:#fff;overflow:hidden}
 .hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 40px;align-items:end;padding-top:26px}
 .hero h1{font-size:clamp(34px,5vw,52px)}.hero p{margin:12px 0 18px;font-size:17px;max-width:36ch}
-.hero form{padding-bottom:34px}.hero input{background:#fff;color:#2b0a18;border:0;min-height:54px;font-size:17px}.hero input::placeholder{color:#75505f}
+.hero form{padding-bottom:34px}.hero input{background:#fff;color:#26130d;border:0;min-height:54px;font-size:17px}.hero input::placeholder{color:#6e5a52}
 #stall{display:block;width:100%}
 @media(max-width:700px){.hero .w{grid-template-columns:minmax(0,1fr);gap:0}.hero form{padding-bottom:20px}}
 #cats{display:flex;gap:8px;padding-block:20px}
@@ -50,12 +51,12 @@ nav{display:flex;gap:4px;margin-right:auto}nav a{color:#fff;text-decoration:none
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:26px 18px}
 @media(max-width:560px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}}
 .p{display:flex;flex-direction:column}.pic{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;display:grid;place-items:center;margin-bottom:10px}
-.pic svg{width:78%}.pic img{width:100%;height:100%;object-fit:cover}.pic b{position:absolute;left:10px;top:10px;background:#fff;color:#2b0a18;border-radius:8px;padding:3px 9px;font-size:14px}.pic b.n{background:var(--man)}
+.pic svg{width:78%}.pic img{width:100%;height:100%;object-fit:cover}.pic b{position:absolute;left:10px;top:10px;background:#fff;color:#26130d;border-radius:8px;padding:3px 9px;font-size:14px}.pic b.n{background:var(--man)}
 .p.out .pic>:first-child{opacity:.4}.p strong{line-height:1.25}.p .pr{font:22px/1.2 Fraunces,Georgia,serif,sans-serif;margin:6px 0 10px}
-.q{margin-top:auto}.q>.b{width:100%}.st{display:grid;grid-template-columns:46px 1fr 46px;align-items:center;text-align:center;background:var(--soft);border-radius:12px;font-weight:800}.st button{height:46px;border:0;border-radius:12px;background:var(--act);color:var(--actink);font-size:22px;line-height:1}
+.q{margin-top:auto}.q>.b{width:100%;background:var(--grn);color:var(--grnink)}.st{display:grid;grid-template-columns:46px 1fr 46px;align-items:center;text-align:center;background:var(--soft);border-radius:12px;font-weight:800}.st button{height:46px;border:0;border-radius:12px;background:var(--grn);color:var(--grnink);font-size:22px;line-height:1}
 .none{grid-column:1/-1;padding:40px 16px;text-align:center;background:var(--soft);border-radius:18px}
 #fams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-#fams a{position:relative;display:flex;flex-direction:column;gap:2px;border-radius:22px;padding:20px 22px 0;color:#2b0a18;text-decoration:none;overflow:hidden;min-height:224px}
+#fams a{position:relative;display:flex;flex-direction:column;gap:2px;border-radius:22px;padding:20px 22px 0;color:#26130d;text-decoration:none;overflow:hidden;min-height:224px}
 #fams strong{font:400 clamp(20px,2.4vw,29px)/1.1 Fraunces,Georgia,serif,sans-serif}#fams a>span{font-size:15px;font-weight:600}
 #fams .im{margin-top:auto;display:flex;align-items:end;justify-content:center;padding:12px 0 14px}#fams .im>*{width:36%;aspect-ratio:1;flex:none;transition:transform .18s}#fams .im>:nth-child(2){width:44%;margin-inline:-6%;position:relative;z-index:1}#fams .im img{object-fit:cover;border-radius:14px}
 #fams a:hover .im>:nth-child(2){transform:translateY(-6px)}
@@ -129,8 +130,8 @@ details{border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--line);padding:4px 
 </div></section>
 <style>
 #k-out{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;padding-top:36px;align-items:start}@media(max-width:780px){#k-out{grid-template-columns:minmax(0,1fr);padding-top:20px}#k-out .kw{order:2}}
-.kw{background:var(--bis);color:#fff;border-radius:24px;padding:clamp(22px,4vw,38px);display:grid;gap:22px;position:relative;overflow:hidden}.kw h2{font-size:clamp(30px,4vw,42px)}.kw>*{position:relative;z-index:1}.kw::after{content:"";position:absolute;right:-60px;bottom:-60px;width:170px;height:170px;border-radius:50%;background:#ffc22422}
-.kw ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}.kw li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}.kw li i{width:44px;height:44px;border-radius:14px;background:var(--man);color:#2b0a18;display:grid;place-items:center}.kw li i svg{width:24px}.kw b{display:block;font-size:17px}.kw li span{opacity:.92}
+.kw{background:var(--bis);color:#fff;border-radius:24px;padding:clamp(22px,4vw,38px);display:grid;gap:22px;position:relative;overflow:hidden}.kw h2{font-size:clamp(30px,4vw,42px)}.kw>*{position:relative;z-index:1}.kw::after{content:"";position:absolute;right:-60px;bottom:-60px;width:170px;height:170px;border-radius:50%;background:#ffe14d22}
+.kw ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}.kw li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}.kw li i{width:44px;height:44px;border-radius:14px;background:var(--man);color:#26130d;display:grid;place-items:center}.kw li i svg{width:24px}.kw b{display:block;font-size:17px}.kw li span{opacity:.92}
 .seg{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);border-radius:14px;padding:4px;gap:4px}.seg button{min-height:46px;border:0;border-radius:11px;background:none;font-weight:800}.seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 0 0 1.5px var(--line)}
 .pin{font-size:28px!important;letter-spacing:.55em;text-align:center;font-weight:800;padding-left:.55em!important;max-width:230px}
 .card{border-radius:20px;box-shadow:inset 0 0 0 1.5px var(--line);padding:clamp(16px,3vw,22px);display:grid;gap:12px;align-content:start;background:var(--card)}
@@ -141,7 +142,7 @@ details{border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--line);padding:4px 
 .trk::before,.trk::after{content:"";position:absolute;top:14px;left:16.66%;height:4px;border-radius:2px;background:var(--line);width:66.66%}.trk::after{background:var(--act);width:calc(66.66% * var(--p))}
 .trk li{position:relative;z-index:1;display:grid;justify-items:center;gap:6px}.trk li::before{content:"✓";display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 3px var(--line);color:transparent;font-weight:800}
 .trk li.on{color:var(--ink)}.trk li.on::before{background:var(--act);box-shadow:none;color:var(--actink)}.trk li.cur::before{content:"";animation:pls 1.8s infinite}
-@keyframes pls{0%{box-shadow:0 0 0 0 #ffc224aa}70%,100%{box-shadow:0 0 0 12px #ffc22400}}
+@keyframes pls{0%{box-shadow:0 0 0 0 #ffe14daa}70%,100%{box-shadow:0 0 0 12px #ffe14d00}}
 .hc{display:grid;gap:8px;padding-block:16px;border-bottom:1px solid var(--line)}
 .hab{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,178px);gap:16px;padding-bottom:8px}.hab .pr{font-size:19px;margin:4px 0 8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:40px;padding:6px 14px;border-radius:20px;border:0;background:var(--soft);font-weight:700}
@@ -190,15 +191,15 @@ details{border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--line);padding:4px 
 </main>
 
 <style>
-footer{background:var(--man);color:#2b0a18}footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;padding-block:28px}footer a{color:inherit;font-weight:700;padding-block:10px;margin-right:20px}footer b{font:24px Fraunces,Georgia,serif,sans-serif}
-dialog{border:0;padding:0;margin:0 0 0 auto;width:min(460px,100%);max-width:100%;height:100dvh;max-height:none;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#2b0a1899}
+footer{background:var(--man);color:#26130d}footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;padding-block:28px}footer a{color:inherit;font-weight:700;padding-block:10px;margin-right:20px}footer b{font:24px Fraunces,Georgia,serif,sans-serif}
+dialog{border:0;padding:0;margin:0 0 0 auto;width:min(460px,100%);max-width:100%;height:100dvh;max-height:none;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#26130d99}
 #dlg[open]{display:flex;flex-direction:column}.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:var(--bis);color:#fff}.dh button{background:none;color:#fff;border:0;font-weight:700;min-height:44px}
 .db{padding:20px;overflow:auto;flex:1;display:grid;gap:18px;align-content:start}.ln{display:grid;grid-template-columns:60px minmax(0,1fr) 138px;gap:12px;align-items:center}.ln .pic{width:60px;margin:0;border-radius:12px}
 .tot{display:grid;gap:4px;border-top:1.5px solid var(--line);padding-top:14px}.tot div{display:flex;justify-content:space-between}.tot .T{font:26px/1.3 Fraunces,Georgia,serif,sans-serif}
 fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}legend{font-weight:700;margin-bottom:6px;padding:0}
 .o{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 12px;border-radius:12px;box-shadow:inset 0 0 0 1.5px var(--line);font-weight:700;cursor:pointer}.o:has(:checked){box-shadow:inset 0 0 0 3px var(--act);background:var(--soft)}.o input{accent-color:var(--act);width:18px;height:18px;margin:0;flex:none}.o i{width:14px;height:14px;border-radius:50%;margin-left:auto;flex:none}
 .pay{background:var(--soft);border-radius:16px;padding:18px;display:grid;gap:6px}.pay b{font:30px/1.1 Fraunces,Georgia,serif,sans-serif}
-#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2b0a18;color:#fff;padding:12px 20px;border-radius:12px;font-weight:700;z-index:20;width:max-content;max-width:calc(100vw - 32px);box-shadow:0 0 0 2px var(--man)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#26130d;color:#fff;padding:12px 20px;border-radius:12px;font-weight:700;z-index:20;width:max-content;max-width:calc(100vw - 32px);box-shadow:0 0 0 2px var(--man)}
 </style>
 <footer><div class="w"><b>Star Express</b><div><a href="#boutique">Boutique</a><a href="#contact">Contact</a><a href="#compte">Mon compte</a><a href="#commandes" id="fg" hidden>Espace gérant</a></div><small id="src" hidden style="color:inherit;width:100%">Certaines photos viennent d’<a href="https://world.openfoodfacts.org" target="_blank" rel="noopener" style="margin:0">Open Food Facts</a>, licence CC BY-SA 3.0.</small></div></footer>
 
@@ -221,12 +222,12 @@ const ON=!!(SB_URL&&SB_KEY);
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),F=n=>Math.round(n).toLocaleString('fr-FR').replace(/\s/g,'\u00a0')+'\u00a0F',uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 /* dessins des produits d'exemple */
-const sh='fill="#2b0a18" opacity=".14"',art=(k,a,b)=>({
+const sh='fill="#26130d" opacity=".14"',art=(k,a,b)=>({
 sack:`<path d="M22 24q28 8 56 0l6 62q-34 8-68 0z" fill="${a}"/><path d="M60 27q10 0 18-3l6 62q-10 3-20 3.500z" ${sh}/><path d="M22 24l-3-10q31 7 62 0l-3 10q-28 8-56 0z" fill="${b}"/><circle cx="48" cy="56" r="15" fill="#fff"/><path d="M48 45q8 11 0 22-8-11 0-22z" fill="${b}"/>`,
 bottle:`<rect x="41" y="6" width="18" height="12" rx="3" fill="${b}"/><path d="M42 18h16v10q12 6 12 18v40q0 7-7 7H37q-7 0-7-7V46q0-12 12-18z" fill="${a}"/><path d="M58 28q12 6 12 18v40q0 7-7 7h-5z" ${sh}/><rect x="30" y="52" width="40" height="24" fill="#fff"/><circle cx="50" cy="64" r="7" fill="${b}"/><path d="M36 46q1-8 7-12" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/>`,
 can:`<path d="M30 16h40l4 8v56l-4 8H30l-4-8V24z" fill="${a}"/><path d="M62 16h8l4 8v56l-4 8h-8z" ${sh}/><path d="M30 16h40l2 5H28zM28 83h44l-2 5H30z" fill="#d8d8dc"/><path d="M26 62q24-22 48-14v14q-24-6-48 14z" fill="${b}"/>`,
 carton:`<path d="M28 34l8-16h28l8 16v56H28z" fill="${a}"/><path d="M60 34h12v56H60z" ${sh}/><path d="M36 18V9h28v9z" fill="${b}"/><path d="M28 62q16-10 22 0t22 0v28H28z" fill="${b}"/>`,
-box:`<path d="M20 22h52v66H20z" fill="${a}"/><path d="M72 22l10-7v66l-10 7z" fill="${a}"/><path d="M72 22l10-7v66l-10 7z" fill="#2b0a18" opacity=".25"/><path d="M20 22l10-7h52l-10 7z" fill="${b}"/><circle cx="46" cy="54" r="17" fill="#fff"/><circle cx="46" cy="54" r="9" fill="${b}"/>`,
+box:`<path d="M20 22h52v66H20z" fill="${a}"/><path d="M72 22l10-7v66l-10 7z" fill="${a}"/><path d="M72 22l10-7v66l-10 7z" fill="#26130d" opacity=".25"/><path d="M20 22l10-7h52l-10 7z" fill="${b}"/><circle cx="46" cy="54" r="17" fill="#fff"/><circle cx="46" cy="54" r="9" fill="${b}"/>`,
 jar:`<rect x="30" y="14" width="40" height="13" rx="3" fill="${b}"/><path d="M28 27h44q6 4 6 12v42q0 8-8 8H30q-8 0-8-8V39q0-8 6-12z" fill="${a}"/><path d="M64 27h8q6 4 6 12v42q0 8-8 8h-6z" ${sh}/><rect x="22" y="46" width="56" height="26" fill="#fff"/><path d="M34 59h32" stroke="${b}" stroke-width="7" stroke-linecap="round"/>`,
 loaf:`<path d="M12 74Q6 64 18 54L64 18q14-8 22 2t-2 22L38 78q-16 10-26-4z" fill="${a}"/><path d="M12 74Q16 78 30 70L86 26q4 8-2 16L38 78q-16 10-26-4z" ${sh}/><path d="M30 46l12 16M46 34l12 16M62 22l11 15" stroke="${b}" stroke-width="6" stroke-linecap="round"/>`,
 round:`<circle cx="36" cy="60" r="25" fill="${a}"/><circle cx="66" cy="62" r="23" fill="${a}"/><path d="M66 39a23 23 0 010 46 30 30 0 000-46z" ${sh}/><path d="M36 35q0-10 8-16M66 39q0-8 6-13" stroke="${b}" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M20 56q2-9 10-12" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".6"/>`,
@@ -242,10 +243,10 @@ tub:`<path d="M24 40q2-24 26-24t26 24z" fill="${b}"/><path d="M18 40h64l-7 46q-2
 const G=[['Riz et céréales','#ffe3a3'],['Huiles et sauces','#ffd0b0'],['Frais et laitages','#cfe8ff'],['Fruits et légumes','#d9efc2'],['Boissons','#ffc9d8'],['Petit-déjeuner','#f3d9bd'],['Entretien et hygiène','#d5ecec'],['Snacking','#ffd966'],['Glaces','#c9defa'],['Pâtes','#ffe8b8']],ORD=[4,7,8,2,3,5,9,0,1,6].map(i=>G[i][0]);
 const S0=`Riz brisé parfumé|0|Sac de 5 kg|3500|24|sack|#f7f1e3|#c2185b
 Couscous de mil|0|Sachet de 500 g|900|18|sack|#e8c684|#7a4a12
-Spaghetti|9|Paquet de 500 g|500|40|box|#1f5fae|#ffc224
+Spaghetti|9|Paquet de 500 g|500|40|box|#1f5fae|#ffe14d
 Farine de blé|0|Sachet de 1 kg|700|4|sack|#fff|#1f5fae
 Huile d’arachide|1|Bouteille de 1 L|1600|22|bottle|#f5b921|#b3261e
-Concentré de tomate|1|Boîte de 400 g|850|35|can|#d1271d|#ffc224
+Concentré de tomate|1|Boîte de 400 g|850|35|can|#d1271d|#ffe14d
 Moutarde|1|Pot de 350 g|1100|12|jar|#e3b12b|#1b7a44
 Mayonnaise|1|Pot de 500 ml|1500|0|jar|#fff0b8|#1f5fae
 Lait entier|2|Brique de 1 L|1200|30|carton|#fff|#1f7fd1
@@ -256,45 +257,45 @@ Bananes|3|Lot de 5|750|20|ban|#ffd02e|#d99a0b
 Tomates fraîches|3|1 kg|800|15|round|#e23b25|#2e8b3d
 Oignons|3|1 kg|600|28|round|#c98638|#8a5317
 Citrons verts|3|Lot de 6|500|18|round|#79b93a|#3f7d20
-Jus de bissap|4|Bouteille de 1 L|1300|25|bottle|#a30f45|#ffc224
+Jus de bissap|4|Bouteille de 1 L|1300|25|bottle|#a30f45|#ffe14d
 Jus de bouye|4|Bouteille de 1 L|1300|21|bottle|#f1dcb8|#7a4a12
 Eau minérale|4|Bouteille de 1,5 L|400|60|bottle|#a9dcf5|#1f7fd1
-Boisson au gingembre|4|Canette de 33 cl|500|36|can|#f0a21c|#8a0f3f
+Boisson au gingembre|4|Canette de 33 cl|500|36|can|#f0a21c|#d4301e
 Baguette|5|La pièce|200|30|loaf|#dd9a48|#f6cf8d
-Café Touba|5|Sachet de 250 g|1200|17|sack|#5b3418|#ffc224
+Café Touba|5|Sachet de 250 g|1200|17|sack|#5b3418|#ffe14d
 Lait en poudre|5|Boîte de 400 g|2600|11|can|#f7f1e3|#1f5fae
 Pâte à tartiner chocolat|5|Pot de 400 g|2200|9|jar|#5b3418|#e23b25
 Savon de ménage|6|Barre de 250 g|350|45|soap|#f2e2b8|#c99a2e
-Lessive en poudre|6|Paquet de 1 kg|1400|13|box|#1f7fd1|#ffc224
-Eau de Javel|6|Bouteille de 1 L|600|19|bottle|#2f6fc0|#ffc224
-Papier toilette|6|Paquet de 6|1500|8|box|#f3c5d5|#8a0f3f
-Chips salées|7|Sachet de 150 g|1000|26|bag|#d1271d|#ffc224
+Lessive en poudre|6|Paquet de 1 kg|1400|13|box|#1f7fd1|#ffe14d
+Eau de Javel|6|Bouteille de 1 L|600|19|bottle|#2f6fc0|#ffe14d
+Papier toilette|6|Paquet de 6|1500|8|box|#f3c5d5|#d4301e
+Chips salées|7|Sachet de 150 g|1000|26|bag|#d1271d|#ffe14d
 Cacahuètes grillées|7|Sachet de 200 g|600|32|bag|#2e8b3d|#e0a052
-Biscuits au chocolat|7|Paquet de 300 g|900|21|box|#5b3418|#ffc224
+Biscuits au chocolat|7|Paquet de 300 g|900|21|box|#5b3418|#ffe14d
 Pop-corn caramel|7|Sachet de 100 g|700|15|bag|#1f7fd1|#e0a052
 Cornet vanille|8|La pièce|800|24|cone|#fff3cf|#d1271d
 Bâtonnet chocolat|8|La pièce|700|30|pop|#ffe9c9|#5b3418
 Glace à la fraise|8|Bac de 1 L|3000|10|tub|#e0477c|#ff9dbd
-Sorbet mangue|8|Bac de 500 ml|2000|4|tub|#f09a12|#ffd02e`;
+Sorbet mangue|8|Bac de 500 ml|2000|4|tub|#f1c232|#ffd02e`;
 const K='starmarket-v1',seed=()=>{const P=S0.split('\n').map((l,i)=>{const a=l.split('|');return{id:'ex'+i,name:a[0],cat:G[a[1]][0],fmt:a[2],price:+a[3],stock:+a[4],art:a.slice(5),ex:1}}),it=(i,q)=>({id:'ex'+i,name:P[i].name,price:P[i].price,q}),now=Date.now();
 return{v:2,P,cart:{},M:[],n:3,O:[{no:2,ex:1,at:now-25*6e4,name:'Client exemple',tel:'77 555 01 02',mode:'Livraison',addr:'Adresse d’exemple',pay:'wave',paid:0,st:'Nouvelle',fee:1000,it:[it(0,1),it(8,2),it(16,2)]},{no:1,ex:1,at:now-3*36e5,name:'Cliente exemple',tel:'78 555 03 04',mode:'Retrait',addr:'',pay:'cash',paid:1,st:'Terminée',fee:0,it:[it(9,1),it(20,3)]}],R:{tel:'',hours:'',addr:'',wave:'',om:'',djamo:'',fee:1000,low:5}}};
 /* produits ajoutés par code-barres : code, nom, famille, format, dessin, date */
 const T17=Date.UTC(2026,11,17),CAT=[
 ['8076800195057','Spaghetti n°5 Barilla',9,'Paquet de 500 g',['pasta','#1f3f94','#d1271d'],T17],
-['8076809570657','Spaghetti n°5 bio Barilla',9,'Paquet de 500 g',['pasta','#2e7d3a','#ffc224'],T17],
+['8076809570657','Spaghetti n°5 bio Barilla',9,'Paquet de 500 g',['pasta','#2e7d3a','#ffe14d'],T17],
 ['8076809545440','Spaghetti n°5 sans gluten Barilla',9,'Paquet de 400 g',['pasta','#e8a51c','#1f3f94'],T17],
 ['8076809577021','Spaghetti de lentilles corail Barilla',9,'Paquet de 250 g',['pasta','#e2683c','#1f3f94'],T17],
 ['8076809581127','Spaghetti Al Bronzo Barilla',9,'Paquet de 400 g',['pasta','#8f1d24','#e0a052'],T17],
-['3038359012631','Spaghetti bio Panzani',9,'Paquet de 500 g',['pasta','#3c8f3f','#ffc224'],T17],
+['3038359012631','Spaghetti bio Panzani',9,'Paquet de 500 g',['pasta','#3c8f3f','#ffe14d'],T17],
 ['3038350015068','Spaghetti Panzani, lot de 6',9,'6 paquets de 500 g',['pasta','#f2b91d','#1b7a44'],T17],
 ['3660861906582','Spaghetti courts Lustucru',9,'Paquet de 500 g',['pasta','#d1271d','#ffe27a'],T17],
 ['8001250310125','Spaghetti n°12 complets De Cecco',9,'Paquet de 500 g',['pasta','#8a5a2b','#39a6c9'],T17],
 ['8001250410122','Spaghetti n°12 aux épinards De Cecco',9,'Paquet de 500 g',['pasta','#4f8f3a','#39a6c9'],T17],
-['8001250008435','Spaghetti Fior di Semola De Cecco',9,'Paquet de 500 g',['pasta','#39a6c9','#ffc224'],T17],
+['8001250008435','Spaghetti Fior di Semola De Cecco',9,'Paquet de 500 g',['pasta','#39a6c9','#ffe14d'],T17],
 ['8000139910142','Spaghetti Garofalo',9,'Paquet de 500 g',['pasta','#2b2b33','#e0a052'],T17],
 ['8008343200059','Spaghetti Grossi n°5 Rummo',9,'Paquet de 500 g',['pasta','#6b4a2f','#d1271d'],T17],
 ['8008343700030','Spaghetti n°3 complets bio Rummo',9,'Paquet de 500 g',['pasta','#5f7d3a','#d1271d'],T17],
-['8005121000085','Spaghetti Ristorante n°8 Divella',9,'Paquet de 500 g',['pasta','#1f5fae','#ffc224'],T17],
+['8005121000085','Spaghetti Ristorante n°8 Divella',9,'Paquet de 500 g',['pasta','#1f5fae','#ffe14d'],T17],
 ['8005121052084','Spaghetti Ristorante n°8 complets Divella',9,'Paquet de 500 g',['pasta','#8a5a2b','#1f5fae'],T17],
 ['8005121044089','Spaghetti sans gluten Divella',9,'Paquet de 400 g',['pasta','#e8a51c','#1f5fae'],T17],
 ['8004690051573','Spaghetti n°15 La Molisana',9,'Paquet de 500 g',['pasta','#1d3f6e','#d1271d'],T17],
@@ -303,8 +304,8 @@ const T17=Date.UTC(2026,11,17),CAT=[
 ['8076810500919','Spaghetti striés n°107 Voiello',9,'Paquet de 500 g',['pasta','#2c6a8f','#e0a052'],T17],
 ['8076810791980','Spaghetti complets Voiello',9,'Paquet de 500 g',['pasta','#8a5a2b','#153a66'],T17],
 ['3560071225872','Spaghetti n°11 Carrefour',9,'Paquet de 500 g',['pasta','#1d4fa3','#d1271d'],T17],
-['3560071015176','Spaghetti Carrefour',9,'Paquet de 500 g',['pasta','#3d7bd1','#ffc224'],T17],
-['3560070328888','Spaghetti Carrefour',9,'Paquet de 1 kg',['pasta','#3d7bd1','#ffc224'],T17],
+['3560071015176','Spaghetti Carrefour',9,'Paquet de 500 g',['pasta','#3d7bd1','#ffe14d'],T17],
+['3560070328888','Spaghetti Carrefour',9,'Paquet de 1 kg',['pasta','#3d7bd1','#ffe14d'],T17],
 ['3564700674079','Spaghetti Turini',9,'Paquet de 1 kg',['pasta','#c73228','#2e7d3a'],T17],
 ['3564700512555','Spaghetti au blé complet Turini',9,'Paquet de 500 g',['pasta','#8a5a2b','#c73228'],T17],
 ['3596710515813','Spaghetti Auchan',9,'Paquet de 1 kg',['pasta','#d63a2f','#2e7d3a'],T17]];
@@ -316,7 +317,7 @@ let D,ready=!ON,admin=false,sb=null;if(ON){D={v:2,P:[],cart:{},M:[],O:[],n:1,R:{
 const save=()=>{if(ON){try{localStorage.setItem(K+'-panier',JSON.stringify(D.cart))}catch{}if(admin)sync();return true}try{localStorage.setItem(K,JSON.stringify(D));return true}catch{toast('Enregistrement impossible : la mémoire du navigateur est pleine ou bloquée');return false}};
 let tt;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,3200)};
 const PAY={wave:'Wave',om:'Orange Money',djamo:'Djamo',cash:'Espèces'},get=id=>D.P.find(p=>p.id===id),tint=c=>(G.find(g=>g[0]===c)||[0,'#ffe3a3'])[1];
-const pic=(p,x='')=>`<div class="pic" style="background:${p&&p.img?'none':tint(p?.cat)}">${p?.img?`<img src="${E(p.img)}" alt="" loading="lazy"${/openfoodfacts|openbeautyfacts|openproductsfacts/.test(p.img)?' style="object-fit:contain;background:#fff;padding:6%"':''}>`:`<svg viewBox="0 0 100 100" aria-hidden="true">${art(...(p?.art||['star','#f09a12','']).map(E))}</svg>`}${x}</div>`;
+const pic=(p,x='')=>`<div class="pic" style="background:${p&&p.img?'none':tint(p?.cat)}">${p?.img?`<img src="${E(p.img)}" alt="" loading="lazy"${/openfoodfacts|openbeautyfacts|openproductsfacts/.test(p.img)?' style="object-fit:contain;background:#fff;padding:6%"':''}>`:`<svg viewBox="0 0 100 100" aria-hidden="true">${art(...(p?.art||['star','#f1c232','']).map(E))}</svg>`}${x}</div>`;
 const cats=()=>[...new Set([...ORD,...D.P.map(p=>p.cat)])].filter(c=>D.P.some(p=>p.cat===c)),isNew=p=>p.at&&Date.now()-p.at<14*864e5;
 /* boutique */
 let cat='',lim=48;
@@ -324,11 +325,11 @@ const PR=p=>p.price>0?F(p.price):'Prix à venir';
 const qh=p=>{const n=D.cart[p.id]||0;return p.price<1?'<button class="b alt" disabled>Bientôt disponible</button>':p.stock<1?'<button class="b alt" disabled>Épuisé</button>':n?`<div class="st"><button data-a="dec" data-id="${E(p.id)}" aria-label="Retirer un ${E(p.name)}">−</button><span>${n}</span><button data-a="inc" data-id="${E(p.id)}" aria-label="Ajouter un ${E(p.name)}">+</button></div>`:`<button class="b" data-a="inc" data-id="${E(p.id)}" aria-label="Ajouter ${E(p.name)} au panier">Ajouter</button>`};
 const found=()=>{const s=norm($('search').value.trim()),o=$('sort').value;let L=D.P.filter(p=>(s||!cat||(cat==='*'?isNew(p):p.cat===cat))&&(!s||norm(p.name+' '+p.cat+' '+p.fmt+' '+(p.ean||'')).includes(s)));if(o==='up')L.sort((a,b)=>(a.price||1e12)-(b.price||1e12));if(o==='down')L.sort((a,b)=>b.price-a.price);if(o==='az')L.sort((a,b)=>a.name.localeCompare(b.name,'fr'));return L};
 const slug=c=>c?c==='*'?'nouveautes':'famille-'+norm(c).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''):'boutique';
-const fams=C=>{if(!ready){$('fams').innerHTML=`<div class="none"><h3>${ON&&loadErr?'Impossible de charger la boutique':'Chargement des produits…'}</h3>${ON&&loadErr?'<p>Vérifiez votre connexion puis rechargez la page.</p>':''}</div>`;return}const N=D.P.some(isNew)?['*',...C]:C;$('fams').innerHTML=N.map(c=>{const L=D.P.filter(p=>c==='*'?isNew(p):p.cat===c),T=[...L].sort((a,b)=>!!b.img-!!a.img).slice(0,3);if(T.length===2)T.reverse();return`<a href="#${slug(c)}" style="background:${c==='*'?'#ffc224':tint(c)}"><strong>${c==='*'?'Nouveautés':E(c)}</strong><span>${L.length} produit${L.length>1?'s':''}</span><div class="im">${T.map(p=>p.img?`<img src="${E(p.img)}" alt="">`:`<svg viewBox="0 0 100 100" aria-hidden="true">${art(...(p.art||['star','#8a0f3f','']).map(E))}</svg>`).join('')}</div></a>`}).join('')||'<div class="none"><h3>La boutique est vide</h3><p>Ajoutez vos premiers produits dans Gestion.</p></div>'};
+const fams=C=>{if(!ready){$('fams').innerHTML=`<div class="none"><h3>${ON&&loadErr?'Impossible de charger la boutique':'Chargement des produits…'}</h3>${ON&&loadErr?'<p>Vérifiez votre connexion puis rechargez la page.</p>':''}</div>`;return}const N=D.P.some(isNew)?['*',...C]:C;$('fams').innerHTML=N.map(c=>{const L=D.P.filter(p=>c==='*'?isNew(p):p.cat===c),T=[...L].sort((a,b)=>!!b.img-!!a.img).slice(0,3);if(T.length===2)T.reverse();return`<a href="#${slug(c)}" style="background:${c==='*'?'#ffe14d':tint(c)}"><strong>${c==='*'?'Nouveautés':E(c)}</strong><span>${L.length} produit${L.length>1?'s':''}</span><div class="im">${T.map(p=>p.img?`<img src="${E(p.img)}" alt="">`:`<svg viewBox="0 0 100 100" aria-hidden="true">${art(...(p.art||['star','#d4301e','']).map(E))}</svg>`).join('')}</div></a>`}).join('')||'<div class="none"><h3>La boutique est vide</h3><p>Ajoutez vos premiers produits dans Gestion.</p></div>'};
 const shop=()=>{const C=cats(),q=$('search').value.trim();if(cat&&cat!=='*'&&!C.includes(cat))cat='';const H=!cat&&!q;$('home').hidden=!H;$('list').hidden=H;$('hero').classList.toggle('mini',!!cat);fams(C);$('cats').innerHTML=[...(D.P.some(isNew)?[['*','Nouveautés']]:[]),...C.map(c=>[c,c])].map(c=>`<button data-a="cat" data-id="${E(c[0])}" aria-pressed="${!q&&c[0]===cat}">${E(c[1])}</button>`).join('');
 $('gt').textContent=q?'Résultats pour « '+q+' »':cat==='*'?'Nouveautés':cat;const L=found();$('grid').innerHTML=L.slice(0,lim).map(p=>`<article class="p ${p.stock<1?'out':''}">${pic(p,p.stock>0&&p.stock<=D.R.low?`<b>Plus que ${p.stock}</b>`:isNew(p)?'<b class="n">Nouveau</b>':'')}<strong>${E(p.name)}</strong><small>${E(p.fmt)}</small><div class="pr">${PR(p)}</div><div class="q" data-q="${E(p.id)}">${qh(p)}</div></article>`).join('')||`<div class="none"><h3>Aucun produit trouvé</h3><p>Essayez un autre mot ou une autre famille.</p></div>`;$('more').hidden=L.length<=lim;$('demo').hidden=!D.P.some(p=>p.ex);$('src').hidden=!D.P.some(p=>/openfoodfacts|openbeautyfacts|openproductsfacts/.test(p.img||''))};
-const stripes=Array.from({length:10},(_,i)=>`<path d="M${i*64} 0h64v46a32 26 0 01-64 0z" fill="${i%2?'#fff':'#ffc224'}"/>`).join('');
-$('stall').innerHTML=`<rect width="640" height="300" fill="#6b0a30"/><rect y="168" width="640" height="10" fill="#f09a12"/><rect y="178" width="640" height="8" fill="#4d0521"/><rect y="282" width="640" height="18" fill="#f09a12"/>`+[[0,10,74],[16,100,82],[5,186,70],[22,262,72],[8,344,82],[10,430,56],[17,500,80],[23,574,58]].map(([i,x,s])=>`<svg x="${x}" y="${168-s*.9}" width="${s}" height="${s}" viewBox="0 0 100 100">${art(...seedArt(i))}</svg>`).join('')+[[13,8,100],[12,112,92],[9,212,104],[14,322,100],[20,424,98],[15,530,100]].map(([i,x,s])=>`<svg x="${x}" y="${282-s*.87}" width="${s}" height="${s}" viewBox="0 0 100 100">${art(...seedArt(i))}</svg>`).join('')+stripes+'<rect y="0" width="640" height="8" fill="#2b0a18" opacity=".12"/>';
+const stripes=Array.from({length:10},(_,i)=>`<path d="M${i*64} 0h64v46a32 26 0 01-64 0z" fill="${i%2?'#fff':'#ffe14d'}"/>`).join('');
+$('stall').innerHTML=`<rect width="640" height="300" fill="#a81d12"/><rect y="168" width="640" height="10" fill="#f1c232"/><rect y="178" width="640" height="8" fill="#7a130a"/><rect y="282" width="640" height="18" fill="#f1c232"/>`+[[0,10,74],[16,100,82],[5,186,70],[22,262,72],[8,344,82],[10,430,56],[17,500,80],[23,574,58]].map(([i,x,s])=>`<svg x="${x}" y="${168-s*.9}" width="${s}" height="${s}" viewBox="0 0 100 100">${art(...seedArt(i))}</svg>`).join('')+[[13,8,100],[12,112,92],[9,212,104],[14,322,100],[20,424,98],[15,530,100]].map(([i,x,s])=>`<svg x="${x}" y="${282-s*.87}" width="${s}" height="${s}" viewBox="0 0 100 100">${art(...seedArt(i))}</svg>`).join('')+stripes+'<rect y="0" width="640" height="8" fill="#26130d" opacity=".12"/>';
 function seedArt(i){return S0.split('\n')[i].split('|').slice(5)}
 /* panier */
 const items=()=>Object.entries(D.cart).map(([id,q])=>({p:get(id),q})).filter(x=>x.p),sub=()=>items().reduce((s,x)=>s+x.q*x.p.price,0),fee=()=>document.querySelector('[name=mode]:checked').value==='Livraison'?D.R.fee:0;
