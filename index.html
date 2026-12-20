@@ -313,9 +313,29 @@ const T17=Date.UTC(2026,11,17),CAT=[
 ['3564700674079','Spaghetti Turini',9,'Paquet de 1 kg',['pasta','#c73228','#2e7d3a'],T17],
 ['3564700512555','Spaghetti au blé complet Turini',9,'Paquet de 500 g',['pasta','#8a5a2b','#c73228'],T17],
 ['3596710515813','Spaghetti Auchan',9,'Paquet de 1 kg',['pasta','#d63a2f','#2e7d3a'],T17]];
+/* chips Bret's et Cheetos ajoutés le 20/12/2026 : identifiant (= nom de la photo), nom, format, code-barres. Prix à mettre dans Gestion, 10 en stock */
+const T20=Date.UTC(2026,11,20),LOT=[
+['brets-ancienne',"Chips Bret's à l'ancienne",'Sachet de 125g','3497911219121'],
+['brets-craquante',"Chips Bret's La Craquante",'Sachet de 125g','3497911119124'],
+['brets-paysanne',"Bret's La Paysanne",'Sachet de 125g','3497917000112'],
+['brets-sel-vinaigre',"Bret's Sel & Vinaigre",'Sachet de 125g','3497911105127'],
+['brets-yakitori',"Chips Bret's Yakitori",'Sachet de 125g','3497917001621'],
+['brets-petits-oignons',"Chips Bret's Petits Oignons",'Sachet de 125g','3497917000303'],
+['brets-pesto-mozzarella',"Bret's Pesto & Mozzarella",'Sachet de 125g','3497917002741'],
+['brets-pizza',"Chips Bret's Saveur Pizza",'Sachet de 125g','3497911123350'],
+['brets-beurre-sale',"Bret's Beurre Salé",'Sachet de 125g','3497917002789'],
+['brets-chevre-piment',"Chips Bret's Chèvre & Piment d'Espelette",'Sachet de 125g','3497917000518'],
+['brets-poulet-braise',"Chips Bret's Poulet Braisé",'Sachet de 125g','3497911101129'],
+['brets-miel-moutarde',"Bret's Miel Moutarde",'Sachet de 125g','3497917003151'],
+['brets-fromage-jura',"Bret's Fromage du Jura",'Sachet de 125g','3497917000907'],
+['brets-pili-pili',"Bret's Pili Pili",'Sachet de 125g','3497917003168'],
+['brets-pommes-frites',"Bret's sauce Pommes Frites",'Sachet de 125g','3497917002352'],
+['brets-tartiflette',"Bret's Tartiflette",'Sachet de 125g','3497917003380'],
+['brets-craquante-6x25',"Bret's La Craquante 6x25g",'6 sachets de 25g','3497911119148'],
+['cheetos-fromage',"Cheetos fromage",'Sachet de 80g','']].map(([id,name,fmt,ean])=>({id,ean,name,cat:'Snacking',fmt,price:0,stock:10,img:'img/produits/'+id+'.webp',at:T20}));
 const trial=()=>{let D;try{D=JSON.parse(localStorage.getItem(K))}catch{}if(!D?.P)D=seed();if(D.v!==2){if(D.P.some(p=>p.ex))D.P.push(...seed().P.slice(28).filter(n=>!D.P.some(p=>p.id===n.id)));D.v=2}
 if(!D.pat){D.pat=1;for(const p of D.P){if((p.id==='ex2'||p.ean==='8076800195057')&&p.cat==='Riz et céréales')p.cat='Pâtes';if(p.ean==='8076800195057')p.art=['pasta','#1f3f94','#d1271d']}}
-D.seen??=[];const NEW=[];for(const[c,name,g,fmt,a,at]of CAT)if(!D.seen.includes(c)){D.seen.push(c);if(!D.P.some(p=>p.ean===c))NEW.push({id:'ean'+c,ean:c,name,cat:G[g][0],fmt,price:0,stock:0,art:a,at})}D.P.unshift(...NEW);return D};
+D.seen??=[];const NEW=[];for(const[c,name,g,fmt,a,at]of CAT)if(!D.seen.includes(c)){D.seen.push(c);if(!D.P.some(p=>p.ean===c))NEW.push({id:'ean'+c,ean:c,name,cat:G[g][0],fmt,price:0,stock:0,art:a,at})}for(const p of LOT)if(!D.seen.includes(p.id)){D.seen.push(p.id);if(!D.P.some(q=>q.id===p.id||(p.ean&&q.ean===p.ean)))NEW.push({...p})}D.P.unshift(...NEW);return D};
 /* en ligne : produits, commandes, messages et réglages viennent de la base ; seul le panier reste dans le navigateur */
 let D,ready=!ON,admin=false,sb=null;if(ON){D={v:2,P:[],cart:{},M:[],O:[],n:1,R:{tel:'',hours:'',addr:'',wave:'',om:'',djamo:'',fee:1000,low:5}};try{D.cart=JSON.parse(localStorage.getItem(K+'-panier'))||{}}catch{}}else D=trial();
 const save=()=>{if(ON){try{localStorage.setItem(K+'-panier',JSON.stringify(D.cart))}catch{}if(admin)sync();return true}try{localStorage.setItem(K,JSON.stringify(D));return true}catch{toast('Enregistrement impossible : la mémoire du navigateur est pleine ou bloquée');return false}};
@@ -424,10 +444,12 @@ const sync=()=>{if(!B)return;clearTimeout(tmr);tmr=setTimeout(()=>{tmr=0;chain=c
 const refresh=()=>{want=1;clearTimeout(rtm);rtm=setTimeout(()=>{chain=chain.then(()=>{if(tmr||!want)return;want=0;return load()}).catch(e=>{console.error(e);toast('Connexion perdue, les données seront mises à jour au prochain chargement')})},400)};
 let chan=null;
 const listen=()=>{if(chan||!admin)return;chan=sb.channel('gestion').on('postgres_changes',{event:'INSERT',schema:'public',table:'orders'},x=>{toast('Nouvelle commande '+no(x.new)+' de '+x.new.name);refresh()}).on('postgres_changes',{event:'INSERT',schema:'public',table:'messages'},x=>{toast('Nouveau message de '+x.new.name);refresh()}).on('postgres_changes',{event:'*',schema:'public',table:'products'},refresh).on('postgres_changes',{event:'UPDATE',schema:'public',table:'orders'},refresh).subscribe()};
+/* en ligne : le lot est envoyé dans la base une seule fois, à la première connexion du gérant */
+const lot=()=>{if(!admin||!B||D.P.some(p=>LOT.some(l=>l.id===p.id)))return;const N=LOT.filter(l=>!D.P.some(p=>l.ean&&p.ean===l.ean)).map(p=>({...p}));if(!N.length)return;D.P.unshift(...N);save();shop();toast(N.length+' produits ajoutés en Snacking : chips Bret’s et Cheetos. Il reste à mettre leurs prix.')};
 const isAdm=async()=>{const{data}=await sb.rpc('is_admin');return data===true};
-const start=async()=>{try{const m=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');sb=m.createClient(SB_URL,SB_KEY);const{data}=await sb.auth.getSession();admin=!!data.session&&await isAdm();await load();listen();go();meLoad()}catch(e){console.error(e);loadErr=true;shop()}
+const start=async()=>{try{const m=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');sb=m.createClient(SB_URL,SB_KEY);const{data}=await sb.auth.getSession();admin=!!data.session&&await isAdm();await load();lot();listen();go();meLoad()}catch(e){console.error(e);loadErr=true;shop()}
 sb?.auth.onAuthStateChange(ev=>{if(ev==='SIGNED_OUT'&&admin){admin=false;if(chan){sb.removeChannel(chan);chan=null}D.O=[];D.M=[];B=snap();go();toast('Vous êtes déconnecté')}})};
-$('lf').onsubmit=async e=>{e.preventDefault();if(!sb)return;$('l-err').textContent='';$('l-ok').disabled=true;try{const{error}=await sb.auth.signInWithPassword({email:$('l-mail').value.trim(),password:$('l-pass').value});if(error)throw Error('E-mail ou mot de passe incorrect.');if(!await isAdm()){await sb.auth.signOut();throw Error('Ce compte n’a pas accès à la gestion.')}admin=true;$('l-pass').value='';chain=chain.then(load);await chain;listen();go()}catch(x){$('l-err').textContent=x.message||'Connexion impossible.'}finally{$('l-ok').disabled=false}};
+$('lf').onsubmit=async e=>{e.preventDefault();if(!sb)return;$('l-err').textContent='';$('l-ok').disabled=true;try{const{error}=await sb.auth.signInWithPassword({email:$('l-mail').value.trim(),password:$('l-pass').value});if(error)throw Error('E-mail ou mot de passe incorrect.');if(!await isAdm()){await sb.auth.signOut();throw Error('Ce compte n’a pas accès à la gestion.')}admin=true;$('l-pass').value='';chain=chain.then(load);await chain;lot();listen();go()}catch(x){$('l-err').textContent=x.message||'Connexion impossible.'}finally{$('l-ok').disabled=false}};
 /* ===== Espace client : numéro de téléphone + code à 4 chiffres, adresses, suivi des commandes ===== */
 const KT=K+'-client',KM=K+'-moi',KI=K+'-invite',CT={compte:'cmd','mes-adresses':'adr','mon-profil':'pro'},STEP={Nouvelle:0,'Prête':1,'Terminée':2};
 let tok='',me=null,MO=[],NOCL=false,kv='login',filled=false,aEdit=-1,last1='';const GP={a:'',o:''};
